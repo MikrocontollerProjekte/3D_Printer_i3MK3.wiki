@@ -21,7 +21,7 @@ I built an enclosure for my 3D printer prusa i3 MK3 with IKEA LACK side tables. 
 * 3D printed parts (see folder STL)
 ---
 <br> 
-<img src="/../images/001-Prusa-i3-MK3.jpg" width="800">
+<img src="../images/001-Prusa-i3-MK3.jpg" width="800">
 <br>3D printer enclosure
 <br>  
 <br>  
